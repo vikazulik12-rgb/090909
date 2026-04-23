@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Танчики: Ретро</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="game-shell">
+        <canvas id="game" width="832" height="832" aria-label="Игровое поле"></canvas>
+      </section>
+      <aside class="hud">
+        <h1>Танчики: Ретро</h1>
+        <p>Управление: <strong>WASD</strong> или <strong>стрелки</strong></p>
+        <p>Выстрел: <strong>Пробел</strong></p>
+        <p>Пауза: <strong>P</strong></p>
+        <div class="stats">
+          <p>Жизни: <span id="lives">3</span></p>
+          <p>Волна: <span id="wave">1</span></p>
+          <p>Счёт: <span id="score">0</span></p>
+          <p>Врагов осталось: <span id="enemies">0</span></p>
+        </div>
+        <p class="tip">Защищай орла внизу карты. Если база уничтожена — игра окончена.</p>
+      </aside>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
